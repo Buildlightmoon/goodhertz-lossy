@@ -1,0 +1,3 @@
+# Goodhertz Lossy
+
+Windows reference.
