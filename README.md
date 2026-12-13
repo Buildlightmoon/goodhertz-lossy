@@ -123,3 +123,4 @@ Automate the bitrate dial with a smooth curve; combine it with the degradation o
 Goodhertz Lossy is a product of Goodhertz, Inc. All trademarks and product names referenced belong to their respective owners. Feature availability and plugin formats depend on the installed version and host application.
 
 <!-- m:d471c592d7 -->
+
